@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoppa</title>
+    <meta property="og:title" content="Hoppa: meydan okuma / challenge">
+    <meta property="og:description" content="Skorumu geçebilir misin? Can you beat my score?">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            color: #fff; text-align: center; min-height: 100vh;
+            background: linear-gradient(135deg, #2e3160 0%, #15162b 100%);
+            display: flex; align-items: center; justify-content: center; padding: 24px;
+        }
+        .card { max-width: 420px; width: 100%; }
+        h1 { font-size: 3.2em; letter-spacing: 6px; color: #FF8A3D; margin-bottom: 20px; }
+        .score {
+            font-size: 5em; font-weight: 900; line-height: 1; margin: 12px 0 4px;
+            color: #FFE0B2;
+        }
+        .msg { font-size: 1.25em; font-weight: 700; margin-bottom: 6px; }
+        .sub { opacity: .8; margin-bottom: 28px; }
+        a.btn {
+            display: block; padding: 16px 20px; border-radius: 18px; font-size: 1.15em;
+            font-weight: 800; text-decoration: none; margin-bottom: 12px;
+        }
+        a.primary { background: #FF8A3D; color: #fff; }
+        a.secondary { background: rgba(255,255,255,.12); color: #fff; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h1>HOPPA</h1>
+    <p class="msg" id="msg"></p>
+    <div class="score" id="score"></div>
+    <p class="sub" id="sub"></p>
+    <a class="btn primary" id="open" href="#"></a>
+    <a class="btn secondary" id="store" href="https://play.google.com/store/apps/details?id=com.aerdog.hoppa"></a>
+</div>
+<script>
+    (function () {
+        var STORE = 'https://play.google.com/store/apps/details?id=com.aerdog.hoppa';
+        // Bağlantıdaki skor: yalnızca 1..100000 arası tam sayı kabul edilir.
+        var raw = new URLSearchParams(location.search).get('s') || '';
+        var score = /^[0-9]{1,6}$/.test(raw) ? parseInt(raw, 10) : 0;
+        if (score < 1 || score > 100000) score = 0;
+
+        var tr = (navigator.language || '').toLowerCase().indexOf('tr') === 0;
+        var t = tr ? {
+            msg: 'Bir arkadaşın sana meydan okuyor!',
+            sub: 'Bu skoru geçebilir misin?',
+            open: 'Oyunu aç ve meydan okumayı kabul et',
+            store: 'Oyun yüklü değil mi? Google Play\'den indir',
+            plain: 'Bas, tut, bırak. Tam ortaya in!'
+        } : {
+            msg: 'A friend challenges you!',
+            sub: 'Can you beat this score?',
+            open: 'Open the game and accept the challenge',
+            store: 'Not installed? Get it on Google Play',
+            plain: 'Press, hold, release. Land dead center!'
+        };
+        document.documentElement.lang = tr ? 'tr' : 'en';
+        document.getElementById('msg').textContent = score ? t.msg : t.plain;
+        document.getElementById('score').textContent = score ? String(score) : '';
+        document.getElementById('sub').textContent = score ? t.sub : '';
+        document.getElementById('store').textContent = t.store;
+
+        var open = document.getElementById('open');
+        open.textContent = t.open;
+        if (score) {
+            // Oyun kuruluysa meydan okumayla açılır; değilse mağaza sayfasına gider.
+            open.href = 'intent://challenge?s=' + score +
+                '#Intent;scheme=hoppa;package=com.aerdog.hoppa;' +
+                'S.browser_fallback_url=' + encodeURIComponent(STORE) + ';end';
+        } else {
+            open.href = STORE;
+        }
+    })();
+</script>
+</body>
+</html>
