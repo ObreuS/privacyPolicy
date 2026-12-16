@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy / Gizlilik Politikası - NotiVault</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            line-height: 1.7; color: #1a1a2e;
+            background: linear-gradient(135deg, #12263a 0%, #2c4a6b 100%); min-height: 100vh;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 24px; }
+        .card { background: #fff; border-radius: 16px; padding: 32px; box-shadow: 0 8px 32px rgba(0,0,0,.15); margin-bottom: 24px; }
+        h1 { font-size: 2em; color: #1F6FEB; margin-bottom: 8px; text-align: center; }
+        .subtitle { text-align: center; color: #666; margin-bottom: 24px; font-size: .95em; }
+        .lang-switch { display: flex; justify-content: center; gap: 12px; margin-bottom: 32px; }
+        .lang-btn { padding: 10px 28px; border: 2px solid #1F6FEB; border-radius: 24px; cursor: pointer; font-weight: 600; background: transparent; color: #1F6FEB; }
+        .lang-btn.active { background: #1F6FEB; color: #fff; }
+        h2 { font-size: 1.25em; color: #1a1a2e; margin: 28px 0 10px; }
+        p, li { margin-bottom: 10px; }
+        ul { padding-left: 22px; }
+        .hidden { display: none; }
+        a { color: #1558B8; }
+        .footer { text-align: center; color: #ddd; font-size: .85em; margin-top: 16px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="card">
+        <h1>NotiVault</h1>
+        <p class="subtitle">Privacy Policy · Gizlilik Politikası<br>Last updated / Son güncelleme: December 16, 2026 / 16 Aralık 2026</p>
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="show('en')">English</button>
+            <button class="lang-btn" onclick="show('tr')">Türkçe</button>
+        </div>
+
+        <div id="en">
+            <p>This privacy policy explains what data the Android app <strong>NotiVault</strong> (package name: com.aerdog.notivault), developed by Aerdog, processes and how it is protected.</p>
+
+            <h2>1. What the app accesses</h2>
+            <p>NotiVault uses Android's notification access (NotificationListenerService), which you grant yourself in system settings after reading an in-app disclosure. With it, the app can read the notifications that other apps show on your device: the app name, title, text, sender name and time. This can include personal messages and other sensitive information. NotiVault does not read SMS, call logs or contacts, does not use the Accessibility API and does not request the list of all installed apps.</p>
+
+            <h2>2. Why it is used</h2>
+            <p>Only to show you your own notification history inside the app: timeline, search, per-app view, removed notifications and statistics. Notification content is not used for any other purpose.</p>
+
+            <h2>3. Where it is stored; no upload, no sharing</h2>
+            <p>Notifications are saved in an encrypted database on your device only. The encryption key is protected by the Android Keystore. Notification content is never uploaded to any server, never shared with anyone, never sold, and never used for advertising or ad targeting. The database is excluded from Android cloud backup and device-transfer, so it is not copied anywhere.</p>
+
+            <h2>4. Retention and your controls</h2>
+            <ul>
+                <li>Retention: the free version keeps up to 30 days of history; Pro keeps history until you delete it, or for a period you choose. Notifications you marked as favorites are kept.</li>
+                <li>You can delete all saved notifications or single items at any time in the app.</li>
+                <li>You can exclude apps so their notifications are never saved, and you can pause recording.</li>
+                <li>You can revoke notification access in Android settings at any time; recording then stops.</li>
+                <li>Uninstalling the app deletes all data stored by it on your device.</li>
+            </ul>
+
+            <h2>5. Advertising (Google AdMob)</h2>
+            <p>The free version shows ads through Google AdMob. To serve and measure ads, Google may process your device's advertising ID, device and app information, approximate location derived from your IP address and usage data about how you interact with ads. Ads never use the content of your notifications. In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent with Google's User Messaging Platform (UMP) before loading ads; you can change your choice at any time under Settings → "Privacy options" in the app, and in Android's Settings → Google → Ads you can reset your advertising ID or opt out of ad personalization. More information: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>. Pro users see no ads and no ads are loaded for them.</p>
+
+            <h2>6. Purchases</h2>
+            <p>The optional one-time Pro purchase is handled by Google Play Billing. Your payment details never reach the app; it only receives confirmation that the purchase is active.</p>
+
+            <h2>7. Children</h2>
+            <p>NotiVault is not directed at children under 13 and does not knowingly collect personal data from children.</p>
+
+            <h2>8. Changes</h2>
+            <p>If this policy changes, the new version will be published at this address with an updated date.</p>
+
+            <h2>9. Contact</h2>
+            <p>Questions: <a href="mailto:aerhanguven@gmail.com">aerhanguven@gmail.com</a></p>
+        </div>
+
+        <div id="tr" class="hidden">
+            <p>Bu gizlilik politikası, Aerdog tarafından geliştirilen <strong>NotiVault</strong> Android uygulamasının (paket adı: com.aerdog.notivault) hangi verileri işlediğini ve nasıl koruduğunu açıklar.</p>
+
+            <h2>1. Uygulamanın eriştiği veriler</h2>
+            <p>NotiVault, Android'in bildirim erişimini (NotificationListenerService) kullanır; bu erişimi uygulama içindeki açıklamayı okuduktan sonra sistem ayarlarından siz verirsiniz. Böylece uygulama, diğer uygulamaların cihazınızda gösterdiği bildirimleri okuyabilir: uygulama adı, başlık, metin, gönderen adı ve saat. Bunlar kişisel mesajları ve diğer hassas bilgileri içerebilir. NotiVault SMS'leri, arama kayıtlarını veya kişileri okumaz, Erişilebilirlik API'sini kullanmaz ve yüklü tüm uygulamaların listesini istemez.</p>
+
+            <h2>2. Ne için kullanılır</h2>
+            <p>Yalnızca kendi bildirim geçmişinizi uygulama içinde göstermek için: zaman çizelgesi, arama, uygulama bazlı görünüm, kaldırılan bildirimler ve istatistikler. Bildirim içeriği başka hiçbir amaçla kullanılmaz.</p>
+
+            <h2>3. Nerede saklanır; yükleme ve paylaşım yok</h2>
+            <p>Bildirimler yalnızca cihazınızdaki şifreli bir veritabanında saklanır. Şifreleme anahtarı Android Keystore ile korunur. Bildirim içeriği hiçbir sunucuya yüklenmez, kimseyle paylaşılmaz, satılmaz ve reklam amacıyla veya reklam hedeflemesi için kullanılmaz. Veritabanı Android bulut yedeğinin ve cihaz aktarımının dışındadır; yani başka bir yere kopyalanmaz.</p>
+
+            <h2>4. Saklama süresi ve kontrolleriniz</h2>
+            <ul>
+                <li>Saklama: ücretsiz sürüm 30 güne kadar geçmişi tutar; Pro, siz silene kadar veya seçtiğiniz süre boyunca tutar. Favori olarak işaretlediğiniz bildirimler korunur.</li>
+                <li>Kayıtlı tüm bildirimleri veya tek tek öğeleri uygulamada istediğiniz zaman silebilirsiniz.</li>
+                <li>Uygulamaları hariç tutarak bildirimlerinin hiç kaydedilmemesini sağlayabilir, kaydı duraklatabilirsiniz.</li>
+                <li>Bildirim erişimini Android ayarlarından istediğiniz zaman kaldırabilirsiniz; kayıt durur.</li>
+                <li>Uygulamayı kaldırmak, uygulamanın cihazınızda sakladığı tüm verileri siler.</li>
+            </ul>
+
+            <h2>5. Reklamlar (Google AdMob)</h2>
+            <p>Ücretsiz sürüm, Google AdMob aracılığıyla reklam gösterir. Reklamları sunmak ve ölçmek için Google; cihazınızın reklam kimliğini, cihaz ve uygulama bilgilerini, IP adresinizden türetilen yaklaşık konumu ve reklamlarla etkileşiminize ilişkin kullanım verilerini işleyebilir. Reklamlar bildirimlerinizin içeriğini asla kullanmaz. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de uygulama, reklam yüklemeden önce Google'ın Kullanıcı Mesajlaşma Platformu (UMP) ile onayınızı ister; tercihinizi uygulamada Ayarlar → "Gizlilik seçenekleri" bölümünden, reklam kimliğinizi sıfırlamayı veya kişiselleştirmeyi kapatmayı ise Android'in Ayarlar → Google → Reklamlar bölümünden istediğiniz zaman değiştirebilirsiniz. Ayrıntı: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google'ın, hizmetlerini kullanan sitelerden veya uygulamalardan elde edilen bilgileri nasıl kullandığı</a>. Pro kullanıcılar reklam görmez ve onlar için reklam yüklenmez.</p>
+
+            <h2>6. Satın almalar</h2>
+            <p>İsteğe bağlı tek seferlik Pro satın alma Google Play Faturalandırma ile yapılır. Ödeme bilgileriniz uygulamaya ulaşmaz; uygulama yalnızca satın almanın geçerli olduğu bilgisini alır.</p>
+
+            <h2>7. Çocuklar</h2>
+            <p>NotiVault 13 yaş altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p>
+
+            <h2>8. Değişiklikler</h2>
+            <p>Bu politika değişirse yeni sürüm güncellenmiş tarihle bu adreste yayımlanır.</p>
+
+            <h2>9. İletişim</h2>
+            <p>Sorularınız için: <a href="mailto:aerhanguven@gmail.com">aerhanguven@gmail.com</a></p>
+        </div>
+    </div>
+    <p class="footer">© 2026 Aerdog</p>
+</div>
+<script>
+    function show(lang) {
+        document.getElementById('tr').classList.toggle('hidden', lang !== 'tr');
+        document.getElementById('en').classList.toggle('hidden', lang !== 'en');
+        document.querySelectorAll('.lang-btn').forEach(function (b, i) { b.classList.toggle('active', (i === 0) === (lang === 'en')); });
+    }
+</script>
+</body>
+</html>
